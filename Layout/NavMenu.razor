@@ -21,33 +21,31 @@
                         <span class="oi" aria-hidden="true"></span> Home
                     </NavLink>
                 </li>
-                @* <li class="nav-item">
-                    <NavLink class="nav-link" href="services">
-                        <span class="oi oi-plus" aria-hidden="true"></span> Services
-                    </NavLink>
-                </li> *@
                 <li class="nav-item">
-                    <NavLink class="nav-link" href="booking">
-                        <span class="oi" aria-hidden="true"></span> Schedule
+                    <NavLink class="nav-link" href="about">
+                        <span class="oi" aria-hidden="true"></span> About
                     </NavLink>
                 </li>
 
-                @* Specific Start 
                 <li class="nav-item">
-                    <NavLink class="nav-link" href="shop">
-                        <span class="oi" aria-hidden="true"></span> Shop
+                    <NavLink class="nav-link" href="classes">
+                        <span class="oi" aria-hidden="true"></span> Classes
                     </NavLink>
                 </li>
-                *@
 
-                @* Specific End *@
+                <li class="nav-item">
+                    <NavLink class="nav-link" href="what-to-expect">
+                        <span class="oi" aria-hidden="true"></span> What to Expect
+                    </NavLink>
+                </li>
+
                 <li class="nav-item">
                     <NavLink class="nav-link" href="contact-me">
                         <span class="oi" aria-hidden="true"></span> Contact Me
                     </NavLink>
                 </li>
             </ul>
-            @if (!NoShowButtonPages.Any(page => NavMan.Uri.Trim('/').Contains(page)))
+            @if (!NoShowButtonPages.Any(page => NavMan.Uri.Trim('/').Contains(page)) && false)
             {
                 <button class="fade-in-delay btn btn-primary custom-btn hide-in-mobile" @onclick=GoToSchedule>
                     Book Your 🕑
@@ -56,7 +54,7 @@
         </div>
 
     </div>
-    @if (!NoShowButtonPages.Any(page => NavMan.Uri.Trim('/').Contains(page)))
+    @if (!NoShowButtonPages.Any(page => NavMan.Uri.Trim('/').Contains(page)) && false)
     {
         <button class="fade-in-delay btn btn-primary custom-btn hide-in-desktop" style="width:90%" @onclick=GoToSchedule>
             Book Your 🕑

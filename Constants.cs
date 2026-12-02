@@ -14,7 +14,7 @@
         public static string CompanyName = "Bersani Yoga";
         public static string CompanyEmail = "annabersani@gmail.com";
         public static string CompanyPhone = "(513) 683-4611";
-        public static string CompanyAddress = "Locations vary";
+        public static string CompanyAddress = "Flexible Locations";
         public static string CompanyMapsURL = ""; //"https://maps.app.goo.gl/uJGaX9ShQaHHAie36";
         
         public static Dictionary<string,string> CompanyHours = new() { 

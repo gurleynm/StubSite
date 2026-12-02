@@ -369,6 +369,7 @@ input.toggler {
     margin-bottom: 1rem;
     background-color: #efe1d6;
     border-radius: .5em;
+    padding: 0em .5em;
 }
 
 .hero-title {
@@ -401,7 +402,7 @@ input.toggler {
 /* SECTIONS */
 
 .section-padding {
-    padding: 5rem 0;
+    padding: 2rem 0;
 }
 
 .section-label {
@@ -534,7 +535,7 @@ input.toggler {
 .social-section {
     background: black;
     color: white;
-    padding: 6rem 0;
+    padding: 3rem 0;
 }
 
 .social-label {

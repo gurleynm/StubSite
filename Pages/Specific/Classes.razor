@@ -1,4 +1,4 @@
-﻿@page "/booking"
+﻿@page "/classes"
 
 @inject NavigationManager NavMan
 @using StubSite.Data.Booking
@@ -24,7 +24,7 @@
 
     protected override void OnInitialized()
     {
-        Constants.CurPage = "Reservations";
+        Constants.CurPage = "Classes";
 
         var uri = new Uri(NavMan.Uri);
         var query = System.Web.HttpUtility.ParseQueryString(uri.Query);

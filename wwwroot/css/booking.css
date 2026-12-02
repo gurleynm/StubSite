@@ -11,6 +11,7 @@
     grid-template-columns: repeat(auto-fit,minmax(75px,1fr));
     gap: 12px;
     padding: 16px 0;
+    scrollbar-color: var(--primary) transparent;
 }
 
 
@@ -194,6 +195,8 @@ transform:translateY(-4px);
         overflow-x: auto;
         scroll-snap-type: x mandatory;
         padding-bottom: 12px;
+        margin-bottom: .5em;
+        gap: 1.5em;
     }
 
 

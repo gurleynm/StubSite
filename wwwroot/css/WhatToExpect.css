@@ -275,14 +275,13 @@
     justify-content: center;
     font-family: Georgia, serif;
     color: var(--sage);
-    margin-bottom: 2rem;
+    flex-shrink:0;
 }
 
 .bring-card h3 {
     font-family: Georgia, serif;
     font-size: 1.35rem;
     font-weight: 400;
-    margin-bottom: .8rem;
 }
 
 .bring-card p {

@@ -1,201 +1,263 @@
 ﻿@page "/"
-@using StubSite.Shared.Specific
-@inject NavigationManager NavMan
 
-<PageTitle>Anna Bersani - Yoga</PageTitle>
+<main class="yoga-home">
 
-<div class="fade-in-delay" style="overflow-x: hidden;">
     <!-- HERO -->
-    <section class="hero-section"
-             style="background-image:url('https://images.unsplash.com/photo-1506126613408-eca07ce68773')">
-
-        <div class="hero-overlay"></div>
-
-        <div class="hero-content container">
-            <div class="hero-subtitle">
-                Private Yoga Instruction
+    <section class="home-hero">
+        <div class="home-hero-overlay"></div>
+        <div class="container home-hero-inner">
+            <div class="hero-copy">
+                <span class="eyebrow">BERSANI YOGA</span>
+                <h1>A practice that<br />meets you where<br /><em>you are.</em></h1>
+                <p>
+                    Discover a more intentional approach to movement,
+                    mindfulness, and well-being through personalized
+                    yoga and breathwork.
+                </p>
+                <div class="hero-actions">
+                    <a href="/contact-me" class="yoga-btn yoga-btn-primary">
+                        Begin Your Practice
+                        <span>→</span>
+                    </a>
+                    <a href="/classes" class="hero-text-link">
+                        Explore Classes
+                    </a>
+                </div>
             </div>
-
-            <h1 class="hero-title">
-                @Constants.CompanyName
-            </h1>
-
-            <p class="hero-description">
-                Personalized yoga instruction for individuals and small groups. Book sessions at partner locations or enjoy private instruction in the comfort of your home.
-            </p>
-
-            <div class="hero-buttons">
-                <button class="btn btn-primary custom-btn" @onclick=@(() => NavMan.NavigateTo("classes"))>
-                    Book a Session
-                </button>
-
-                <button class="btn btn-outline-light custom-btn" @onclick=@(() => NavMan.NavigateTo("#visit"))>
-                    Visit
-                </button>
+            <div class="hero-note">
+                <span class="note-line"></span>
+                <span>Movement · Breath · Presence</span>
             </div>
         </div>
+        <div class="hero-bottom-label">A MORE PERSONAL KIND OF YOGA</div>
     </section>
 
-    <!-- THE SPACE -->
-    <section class="section-padding" id="space">
+
+    <!-- INTRODUCTION -->
+    <section class="home-intro section-space">
         <div class="container">
-            <div class="flex-c-start" style="width:100%">
-                <div>
-                    <div class="section-label">
-                        THE EXPERIENCE
-                    </div>
-
-                    <h2 class="section-title">
-                        Find balance,
-                        strength &
-                        confidence.
-                    </h2>
-
-                    <p class="section-text">
-                        Personalized yoga instruction for individuals and small groups. Book sessions at partner locations or enjoy private instruction in the comfort of your home.
+            <div class="intro-layout">
+                <div class="intro-heading">
+                    <span class="eyebrow">MORE THAN A WORKOUT</span>
+                    <h2>Make space for<br /><em>yourself.</em></h2>
+                </div>
+                <div class="intro-copy">
+                    <p>
+                        Yoga doesn't have to look a certain way, happen
+                        in a certain place, or be reserved for a certain
+                        kind of person.
                     </p>
+                    <p>
+                        It's an opportunity to slow down, reconnect with
+                        your body, and find practices that support where
+                        you are in life. Whether you're new to yoga or
+                        continuing a familiar practice, there's room
+                        for you here.
+                    </p>
+                    <a href="/what-to-expect" class="underlined-link">
+                        Discover the experience <span>↗</span>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Meet Your Instructor -->
-    <section class="section-padding" id="instructor">
+
+    <!-- PRACTICE OPTIONS -->
+    <section class="practice-section section-space">
         <div class="container">
-            <div class="row align-items-center g-5">
+            <div class="section-heading-center">
+                <span class="eyebrow">FIND YOUR WAY IN</span>
+                <h2>Practice that fits <em>your life.</em></h2>
+                <p>
+                    Different goals, different settings, one practice
+                    centered around you.
+                </p>
+            </div>
 
-                <div class="col-lg-6">
-                    <div class="section-label">
-                        Meet Your Instructor
+            <div class="practice-grid">
+
+                <a href="/classes" class="practice-card">
+                    <div class="practice-image practice-image-one"></div>
+                    <div class="practice-card-content">
+                        <span class="card-number">01 / PERSONAL</span>
+                        <h3>One-on-One Practice</h3>
+                        <p>
+                            Personalized instruction shaped around
+                            your goals, comfort level, and individual
+                            needs.
+                        </p>
+                        <span class="card-link">Explore private sessions ↗</span>
                     </div>
+                </a>
 
-                    <h2 class="section-title">
-                        Hi, I'm Anna.
-                    </h2>
+                <a href="/classes" class="practice-card">
+                    <div class="practice-image practice-image-two"></div>
+                    <div class="practice-card-content">
+                        <span class="card-number">02 / TOGETHER</span>
+                        <h3>Small Group Sessions</h3>
+                        <p>
+                            Share the experience of yoga with friends
+                            or others looking to build a consistent
+                            and supportive practice.
+                        </p>
+                        <span class="card-link">Explore group sessions ↗</span>
+                    </div>
+                </a>
 
-                    <p class="section-text">
-                        With over 10 years of yoga experience and certified instruction, my goal is to help students build strength, improve mobility, and create sustainable wellness habits through personalized practice.
+                <a href="/contact-me" class="practice-card">
+                    <div class="practice-image practice-image-three"></div>
+                    <div class="practice-card-content">
+                        <span class="card-number">03 / COMMUNITY</span>
+                        <h3>Community & Organizations</h3>
+                        <p>
+                            Bring yoga and breathwork into the spaces
+                            where people live, work, learn, and connect.
+                        </p>
+                        <span class="card-link">Discuss an opportunity ↗</span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PHILOSOPHY / EXPERIENCE -->
+    <section class="home-philosophy section-space">
+        <div class="container">
+            <div class="philosophy-layout">
+                <div class="philosophy-image">
+                    <img src="/images/insta.jpg"
+                         alt="Yoga practice and mindful movement" />
+                    <div class="image-caption">
+                        <span>YOUR PRACTICE</span>
+                        <span>YOUR PACE</span>
+                    </div>
+                </div>
+
+                <div class="philosophy-copy">
+                    <span class="eyebrow">A DIFFERENT APPROACH</span>
+                    <h2>There is no<br />one way to <em>begin.</em></h2>
+                    <p>
+                        Every person brings something different to
+                        their practice. Your experience, your body,
+                        and your goals deserve to be considered.
+                    </p>
+                    <p>
+                        Through intentional movement, breathwork,
+                        and present-moment awareness, sessions are
+                        designed to create space for growth without
+                        pressure to keep up or measure yourself
+                        against someone else.
                     </p>
 
-                    <div class="feature-row">
+                    <div class="philosophy-points">
                         <div>
-                            <div class="feature-number">
-                                Certified
-                            </div>
-
-                            <div class="feature-text">
-                                200 YTT Certified
-                            </div>
+                            <span>01</span>
+                            <p>Move at your own pace</p>
                         </div>
-
                         <div>
-                            <div class="feature-number">
-                                Vinyasa Style
-                            </div>
-
-                            <div class="feature-text">
-                                Focus Present Practice Yoga
-                            </div>
+                            <span>02</span>
+                            <p>Focus on what you need</p>
                         </div>
-                    </div>
-                </div>
-
-                <div class="col-lg-6">
-                    <div class="gallery-grid">
-                        <img src="/images/insta.jpg"
-                             class="gallery-img tall" />
-
-                        <img src="https://static.wixstatic.com/media/9ebef2_07165e272a8e40b4961e0417a6aab60c~mv2.jpeg/v1/crop/x_0,y_424,w_1242,h_1360/fill/w_582,h_638,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/image0.jpeg"
-                             class="gallery-img tall offset-img" />
-
-                        @* <img src="https://static.wixstatic.com/media/9ebef2_07165e272a8e40b4961e0417a6aab60c~mv2.jpeg/v1/crop/x_0,y_424,w_1242,h_1360/fill/w_582,h_638,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/image0.jpeg"
-                             class="gallery-img wide" /> *@
+                        <div>
+                            <span>03</span>
+                            <p>Build a sustainable practice</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- VISIT -->
 
-    <section class="section-padding" id="visit">
+    <!-- FLEXIBLE LOCATIONS -->
+    <section class="home-locations section-space">
         <div class="container">
-            <div class="row g-5 align-items-center">
+            <div class="locations-layout">
+                <div class="locations-heading">
+                    <span class="eyebrow">YOGA WITHOUT BOUNDARIES</span>
+                    <h2>Wherever you<br />feel comfortable<br /><em>starting.</em></h2>
+                </div>
 
-                <div class="col-lg-6">
-                    <div class="section-label">
-                        VISIT ME
+                <div class="locations-content">
+                    <p class="locations-lead">
+                        Your practice shouldn't be limited by the
+                        walls of a studio.
+                    </p>
+                    <p>
+                        Whether it's in your home, online, or within
+                        a community or organizational setting,
+                        yoga and breathwork can be brought to the
+                        people and places where they can make
+                        a meaningful difference.
+                    </p>
+
+                    <div class="location-tags">
+                        <span>At Home</span>
+                        <span>Online</span>
+                        <span>Community Spaces</span>
+                        <span>Organizations</span>
+                        <span>And More</span>
                     </div>
-                    <h2 class="section-title">
-                        Start your journey with me.
-                    </h2>
 
-                    <hr style="width:100%;opacity:1;background-color:@Accent" />
-
-                    <div class="visit-block">
-                        <h3><span class="oi oi-map-marker" /> Flexible Locations</h3>
-                        <p>Yoga and breathwork can meet you wherever you are. Whether it's in the comfort of your home, 
-                            online, or within community spaces and organizations, sessions are designed to bring these 
-                            practices to people where they feel most accessible and meaningful. </p>
-                    </div>
+                    <a href="/contact-me" class="yoga-btn yoga-btn-dark">
+                        Find the Right Setting <span>→</span>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- SOCIAL -->
-    <section class="social-section">
-        <div class="container text-center">
 
-            <div class="flex-r-100">
-                <div class="section-label social-label">
-                    FOLLOW ALONG
+    <!-- MEET ANNA -->
+    <section class="home-meet section-space">
+        <div class="container">
+            <div class="meet-layout">
+                <div class="meet-image">
+                    <img src="https://static.wixstatic.com/media/9ebef2_07165e272a8e40b4961e0417a6aab60c~mv2.jpeg/v1/crop/x_0,y_424,w_1242,h_1360/fill/w_582,h_638,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/image0.jpeg"
+                         alt="Anna Bersani, yoga instructor" />
+                </div>
+                <div class="meet-copy">
+                    <span class="eyebrow">THE PERSON BEHIND THE PRACTICE</span>
+                    <h2>Meet <em>Anna.</em></h2>
+                    <p>
+                        A thoughtful, personalized approach to yoga
+                        begins with the person guiding you. Get to
+                        know Anna, her journey, and the philosophy
+                        behind Bersani Yoga.
+                    </p>
+                    <a href="/about" class="underlined-link">
+                        A little more about Anna <span>↗</span>
+                    </a>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <h2 class="social-title">
-                @@aebersani
-            </h2>
 
-            <p class="social-text">
-                Flexible options designed around your schedule and goals.
+    <!-- FINAL CTA -->
+    <section class="home-cta">
+        <div class="container">
+            <span class="eyebrow">YOUR NEXT STEP STARTS HERE</span>
+            <h2>Let's find a practice<br />that feels <em>right.</em></h2>
+            <p>
+                Have questions, want to explore your options, or
+                interested in bringing yoga to your community?
+                Let's start a conversation.
             </p>
-
-            <div class="flex-r-100-wrap">
-                @foreach (string key in Constants.CompanySocials.Keys)
-                {
-                    <button class="custom-btn social-btn" @onclick=@(() => NavMan.NavigateTo(Constants.CompanySocials[key]))>
-                        Visit @key
-                    </button>
-                }
-            </div>
+            <a href="/contact-me" class="yoga-btn yoga-btn-primary">
+                Get in Touch <span>→</span>
+            </a>
         </div>
     </section>
-</div>
+
+</main>
 
 @code {
-    [CascadingParameter(Name = "Main")]
-    public string Main { get; set; }
-
-    [CascadingParameter(Name = "Accent")]
-    public string Accent { get; set; }
-
-    [CascadingParameter(Name = "Text")]
-    public string Text { get; set; }
-
-    [CascadingParameter(Name = "ButtonText")]
-    public string ButtonText { get; set; }
-
-    protected override Task OnInitializedAsync()
+    protected override void OnInitialized()
     {
         Constants.CurPage = "Home";
-        return base.OnInitializedAsync();
-    }
-
-    public class DrinkItem
-    {
-        public string Name { get; set; } = "";
-        public string Description { get; set; } = "";
-        public string ImgSrc { get; set; } = "";
     }
 }

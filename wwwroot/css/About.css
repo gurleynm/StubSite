@@ -1,13 +1,7 @@
 ﻿
 .about-page {
-    --cream: #efe1d6;
-    --sage: #7a9d82;
-    --sand: #dfb887;
-    --dark: #303c34;
-    --muted: #68736a;
-    --white: #fffdf9;
-    color: var(--dark);
-    background: var(--white);
+    color: var(--color-text);
+    background: var(--color-background);
     font-family: inherit;
     overflow: hidden;
 }
@@ -25,7 +19,7 @@
 
 .eyebrow {
     display: inline-block;
-    color: var(--sage);
+    color: var(--color-primary);
     font-size: .72rem;
     font-weight: 700;
     letter-spacing: .2em;
@@ -52,7 +46,7 @@
 }
 
     .about-page h1 em {
-        color: var(--sage);
+        color: var(--color-primary);
         font-weight: 400;
     }
 
@@ -62,7 +56,7 @@
 }
 
 .about-page p {
-    color: var(--muted);
+    color: var(--color-text-muted);
     line-height: 1.9;
     font-size: 1rem;
     margin-bottom: 1.25rem;
@@ -71,7 +65,7 @@
 /* HERO */
 
 .about-hero {
-    background: var(--cream);
+    background: var(--color-surface);
     display: grid;
     grid-template-columns: 1.05fr .95fr;
     min-height: 620px;
@@ -93,7 +87,7 @@
 .hero-image {
     min-height: 550px;
     position: relative;
-    background: var(--sand);
+    background: var(--color-surface-accent);
 }
 
     .hero-image img {
@@ -105,7 +99,7 @@
     position: absolute;
     bottom: 2rem;
     left: 2rem;
-    background: var(--white);
+    background: var(--color-background);
     padding: 1.1rem 1.5rem;
     display: flex;
     flex-direction: column;
@@ -115,7 +109,7 @@
     .image-caption span {
         font-size: .65rem;
         letter-spacing: .15em;
-        color: var(--sage);
+        color: var(--color-primary);
         font-weight: 700;
     }
 
@@ -138,12 +132,12 @@
 }
 
 .btn-primary {
-    background: var(--sage);
+    background: var(--color-primary);
     color: white;
 }
 
     .btn-primary:hover {
-        background: var(--dark);
+        background: var(--color-text);
         transform: translateY(-2px);
     }
 
@@ -162,7 +156,7 @@
 .section-image {
     height: 520px;
     position: relative;
-    background: var(--cream);
+    background: var(--color-surface);
 }
 
     .section-image img {
@@ -174,7 +168,7 @@
     position: absolute;
     width: 75%;
     height: 75%;
-    background: var(--sand);
+    background: var(--color-surface-accent);
     bottom: -22px;
     left: -22px;
 }
@@ -187,7 +181,7 @@
 /* COSTA RICA */
 
 .retreat-section {
-    background: var(--cream);
+    background: var(--color-surface);
     display: grid;
     grid-template-columns: 1.1fr .9fr;
     align-items: stretch;
@@ -207,7 +201,7 @@
 .retreat-image {
     position: relative;
     min-height: 550px;
-    background: var(--sage);
+    background: var(--color-primary);
 }
 
     .retreat-image img {
@@ -219,7 +213,7 @@
     position: absolute;
     bottom: 2rem;
     right: 2rem;
-    background: var(--white);
+    background: var(--color-background);
     padding: .9rem 1.3rem;
     font-size: .7rem;
     font-weight: 700;
@@ -227,7 +221,7 @@
 }
 
     .location-tag span {
-        color: var(--sage);
+        color: var(--color-primary);
         margin-right: .5rem;
     }
 
@@ -239,7 +233,7 @@
 }
 
     .retreat-signature span {
-        color: var(--muted);
+        color: var(--color-text-muted);
         font-size: .85rem;
     }
 
@@ -248,7 +242,7 @@
         font-size: 2rem;
         font-weight: 400;
         font-style: italic;
-        color: var(--sage);
+        color: var(--color-primary);
     }
 
 /* PHILOSOPHY */
@@ -279,14 +273,14 @@
 
 .value-card {
     padding: 2.5rem;
-    background: var(--cream);
+    background: var(--color-surface);
 }
 
 .value-number {
     display: block;
     font-family: Georgia, serif;
     font-size: 2rem;
-    color: var(--sage);
+    color: var(--color-primary);
     margin-bottom: 2rem;
 }
 
@@ -307,12 +301,12 @@
 .about-cta {
     text-align: center;
     padding: 6rem 2rem;
-    background: var(--sage);
+    background: var(--color-primary);
     color: white;
 }
 
     .about-cta .eyebrow {
-        color: var(--cream);
+        color: var(--color-surface);
     }
 
     .about-cta h2 {
@@ -327,14 +321,194 @@
     }
 
 .btn-light {
-    background: var(--white);
-    color: var(--dark);
+    background: var(--color-background);
+    color: var(--color-text);
 }
 
     .btn-light:hover {
-        background: var(--cream);
+        background: var(--color-surface);
         transform: translateY(-2px);
     }
+
+
+/* =========================================
+   EXPERIENCE & TRAINING
+========================================= */
+
+.about-experience-section {
+    background: var(--color-surface-alt);
+    padding: 7rem 2rem;
+}
+
+.about-experience-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* FEATURED QUOTE */
+
+.about-experience-quote {
+    max-width: 900px;
+    margin: 0 auto 6rem;
+    text-align: center;
+}
+
+    .about-experience-quote .eyebrow {
+        color: var(--color-primary);
+    }
+
+    .about-experience-quote h2 {
+        margin-bottom: 2rem;
+    }
+
+    .about-experience-quote blockquote {
+        margin: 0 auto 1.75rem;
+        max-width: 850px;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: clamp(1.25rem, 2.3vw, 1.8rem);
+        font-weight: 400;
+        font-style: italic;
+        line-height: 1.65;
+        color: var(--color-secondary);
+    }
+
+.about-experience-attribution {
+    display: inline-block;
+    color: var(--color-primary);
+    font-size: .9rem;
+    font-weight: 600;
+    letter-spacing: .05em;
+}
+
+/* CERTIFICATION GALLERY */
+
+.certifications-section {
+    border-top: 1px solid var(--color-border);
+    padding-top: 4rem;
+}
+
+.certifications-heading {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+    .certifications-heading h3 {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+        font-weight: 400;
+        color: var(--color-secondary);
+        margin-bottom: 1rem;
+    }
+
+    .certifications-heading p {
+        max-width: 550px;
+        margin: 0 auto;
+    }
+
+.certification-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.certification-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: var(--color-text);
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+    .certification-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 30px rgba(48, 60, 52, .1);
+    }
+
+.certification-image {
+    height: 320px;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-surface);
+}
+
+    .certification-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+.certification-caption {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+    padding: 1.25rem;
+}
+
+    .certification-caption > span:first-child {
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 1.15rem;
+    }
+
+.certification-view {
+    color: var(--color-primary);
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.certification-placeholder {
+    text-align: center;
+    padding: 2rem;
+    color: var(--color-text-muted);
+    background: var(--color-surface);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .certification-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .about-experience-quote {
+        margin-bottom: 4rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-experience-section {
+        padding: 5rem 1.25rem;
+    }
+
+    .about-experience-quote {
+        margin-bottom: 3.5rem;
+    }
+
+        .about-experience-quote blockquote {
+            font-size: 1.2rem;
+            line-height: 1.65;
+        }
+
+    .certifications-section {
+        padding-top: 3rem;
+    }
+
+    .certification-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .certification-image {
+        height: 350px;
+    }
+}
+
 
 /* RESPONSIVE */
 

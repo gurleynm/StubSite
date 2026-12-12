@@ -1,4 +1,6 @@
 ﻿@inherits LayoutComponentBase
+@inject IJSRuntime JSRuntime
+
 <style>
     .header {
         position: relative;
@@ -38,6 +40,32 @@
         border-radius: 999px;
         font-weight: 600;
     }
+
+
+    :root {
+        /* Brand colors */
+        --color-primary: #00674F;
+        --color-primary-hover: #004F3D;
+        --color-secondary: #414C43;
+        --color-accent: #D99AAE;
+        /* Backgrounds */
+        --color-background: #FFFDFA;
+        --color-surface: #EFE1D6;
+        --color-surface-alt: #FBF8F4;
+        --color-surface-accent: #DFB887;
+        /* Text */
+        --color-text: #303C34;
+        --color-text-muted: #68736A;
+        --color-text-light: #FFFFFF;
+        /* Borders and details */
+        --color-border: rgba(48, 60, 52, 0.16);
+        --color-border-light: rgba(255, 255, 255, 0.65);
+        /* Overlays */
+        --color-overlay: rgba(35, 43, 37, 0.83);
+        --color-overlay-mid: rgba(35, 43, 37, 0.58);
+        --color-overlay-light: rgba(35, 43, 37, 0.12);
+    }
+
 </style>
 
 <CascadingValue Value="ButtonText" Name="ButtonText">
@@ -69,5 +97,13 @@
     string Accent { get; set; } = Constants.ColorScheme["Accent"];
     string Text { get; set; } = Constants.ColorScheme["Text"];
     string ButtonText { get; set; } = Constants.ColorScheme["ButtonText"];
+
+    protected override void OnAfterRender(bool firstRender)
+    {
+        if (firstRender)
+            JSRuntime.InvokeVoidAsync("ResetAppBackColor");
+
+        base.OnAfterRender(firstRender);
+    }
 }
 

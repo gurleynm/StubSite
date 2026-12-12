@@ -31,7 +31,7 @@
     <!-- INTRODUCTION -->
     <section class="journey-section" id="my-journey">
         <div class="section-image">
-            <img src="/images/insta.jpg"
+            <img src="/images/learning.jpeg"
                  alt="Anna Bersani"
                  onerror="this.style.display='none'" />
             <div class="image-accent"></div>
@@ -42,17 +42,7 @@
             <h2>Always learning. Always growing.</h2>
 
             <p>
-                My yoga journey is one of continual discovery.
-                What began as a practice of movement has grown into
-                something much deeper - a way to find balance,
-                build awareness, and create space for both physical
-                and personal growth.
-            </p>
-
-            <p>
-                As I continue developing my own practice and
-                expanding my knowledge, I'm excited to share
-                what I learn with the people who join me.
+                To me, yoga has been something that I have found myself coming back to time and time again. I first discovered yoga in college and began a consistent practice back in 2018.
             </p>
         </div>
     </section>
@@ -64,7 +54,7 @@
             <h2>Growing through new experiences.</h2>
 
             <p>
-                Right now, I'm spending time in beautiful Costa Rica,
+                Recently, I have been spending time in beautiful Costa Rica,
                 continuing my yoga education and deepening my own
                 personal practice.
             </p>
@@ -90,7 +80,7 @@
         </div>
 
         <div class="retreat-image">
-            <img src="/images/costa-rica.jpg"
+            <img src="/images/costa-rica.jpeg"
                  alt="Yoga practice surrounded by the natural beauty of Costa Rica"
                  onerror="this.style.display='none'" />
             <div class="location-tag">
@@ -105,17 +95,85 @@
         <h2>Come as you are. Grow at your own pace.</h2>
 
         <p class="philosophy-intro">
-            Yoga isn't about being perfect, touching your toes,
-            or keeping up with anyone else. It's about showing up
-            for yourself.
+            Yoga isn't about being perfect, touching your toes, or keeping up with anyone else. It's about showing up for yourself.
         </p>
 
+    </section>
+
+    <!-- EXPERIENCE -->
+
+    <section class="about-experience-section" id="about-experience">
+        <div class="about-experience-container">
+
+            <div class="about-experience-quote">
+                <span class="eyebrow">EXPERIENCE &amp; TRAINING</span>
+
+                <h2>A practice rooted in learning</h2>
+
+                <blockquote>
+                    “I already knew how much benefit there was physically from yoga
+                    but I also started to notice how helpful it was mentally and
+                    emotionally as well. It is such an honor and a privilege to now
+                    be certified to facilitate both yoga and breathwork sessions
+                    and to know that I am a lineage holder. I am so extremely
+                    grateful and blessed to have been given this honor.”
+                </blockquote>
+
+                <span class="about-experience-attribution">— Anna Bersani</span>
+            </div>
+
+            <div class="certifications-section">
+                <div class="certifications-heading">
+                    <span class="eyebrow">CONTINUING EDUCATION</span>
+                    <h3>Certifications &amp; Training</h3>
+                    <p>
+                        A collection of the training and certifications that have
+                        shaped my practice and teaching.
+                    </p>
+                </div>
+
+                @if (CertificationDocuments.Count > 0)
+                {
+                    <div class="certification-grid">
+                        @foreach (var certification in CertificationDocuments)
+                        {
+                            <a class="certification-card"
+                               href="@certification.ImagePath"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="@($"View {certification.Title} certification")">
+
+                                <div class="certification-image">
+                                    <img src="@certification.ImagePath"
+                                         alt="@certification.Title"
+                                         loading="lazy" />
+                                </div>
+
+                                <div class="certification-caption">
+                                    <span>@certification.Title</span>
+                                    <span class="certification-view">
+                                        View document ↗
+                                    </span>
+                                </div>
+                            </a>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="certification-placeholder">
+                        Certification documents coming soon.
+                    </p>
+                }
+            </div>
+
+        </div>
     </section>
 
     <!-- CLOSING CTA -->
     <section class="about-cta">
         <span class="eyebrow">YOUR MAT IS WAITING</span>
-        <h2>I'd love to practice with you.</h2>
+        <h2 style="color:var(--text-color-light)">I'd love to practice with you.</h2>
         <p>
             Whether you're brand new to yoga or have been practicing
             for years, there's a place for you here.
@@ -130,4 +188,19 @@
     {
         Constants.CurPage = "About Me";
     }
+
+
+    private List<CertificationDocument> CertificationDocuments = new()
+    {
+        new("200-Hour Yoga Teacher Training",
+            "/images/certifications/200ytt.jpg"),
+
+        new("Trauma-Informed Yin Certification",
+            "/images/certifications/yin.jpg"),
+
+        new("Breathwork Facilitation",
+            "/images/certifications/breathwork.jpg")
+    };
+
+    private record CertificationDocument(string Title, string ImagePath);
 }

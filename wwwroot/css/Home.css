@@ -4,14 +4,8 @@
 ========================================= */
 
 .yoga-home {
-    --home-cream: #efe1d6;
-    --home-sage: #7a9d82;
-    --home-sand: #dfb887;
-    --home-dark: #414c43;
-    --home-text: #5d5a53;
-    --home-white: #fbf8f4;
-    background: var(--home-cream);
-    color: var(--home-dark);
+    background: var(--color-surface);
+    color: var(--color-secondary);
     overflow: hidden;
     font-family: 'IMPRISHA', Georgia, serif;
 }
@@ -32,19 +26,19 @@
     .yoga-home h1,
     .yoga-home h2,
     .yoga-home h3 {
-        color: var(--home-dark);
+        color: var(--color-secondary);
         font-weight: 400;
     }
 
     .yoga-home p {
-        color: var(--home-text);
+        color: var(--color-text-muted);
         font-family: Arial, sans-serif;
         font-size: 1rem;
         line-height: 1.9;
     }
 
     .yoga-home em {
-        color: var(--home-sage);
+        color: var(--color-primary);
         font-weight: 400;
     }
 
@@ -58,7 +52,7 @@
 
     .yoga-home .eyebrow {
         display: inline-block;
-        color: var(--home-sage);
+        color: var(--color-primary);
         font-family: Arial, sans-serif;
         font-size: .72rem;
         font-weight: 700;
@@ -95,23 +89,23 @@
         }
 
     .yoga-home .yoga-btn-primary {
-        background: var(--home-sage);
+        background: var(--color-primary);
         color: #fff;
     }
 
         .yoga-home .yoga-btn-primary:hover {
-            background: #66866e;
+            background: var(--color-primary-hover);
             color: white;
             transform: translateY(-2px);
         }
 
     .yoga-home .yoga-btn-dark {
-        background: var(--home-dark);
+        background: var(--color-secondary);
         color: white;
     }
 
         .yoga-home .yoga-btn-dark:hover {
-            background: #303a32;
+            background: var(--color-text);
             color: white;
             transform: translateY(-2px);
         }
@@ -121,8 +115,8 @@
         align-items: center;
         gap: 1rem;
         padding-bottom: 6px;
-        border-bottom: 1px solid var(--home-sage);
-        color: var(--home-dark);
+        border-bottom: 1px solid var(--color-primary);
+        color: var(--color-secondary);
         text-decoration: none;
         font-family: Arial, sans-serif;
         font-size: .9rem;
@@ -131,7 +125,7 @@
     }
 
         .yoga-home .underlined-link:hover {
-            color: var(--home-sage);
+            color: var(--color-primary);
             gap: 1.4rem;
         }
 
@@ -145,7 +139,7 @@
     min-height: 690px;
     display: flex;
     align-items: center;
-    background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773');
+    background-image: url('/images/hero.jpeg');
     background-size: cover;
     background-position: center 45%;
     color: white;
@@ -172,7 +166,7 @@
 }
 
 .home-hero .eyebrow {
-    color: #e5d3bd;
+    color: var(--color-accent);
 }
 
 .home-hero h1 {
@@ -184,7 +178,7 @@
 }
 
     .home-hero h1 em {
-        color: #d8bd9b;
+        color: var(--color-accent);
     }
 
 .home-hero p {
@@ -211,19 +205,6 @@
     font-size: .9rem;
 }
 
-.home-hero .hero-note {
-    align-self: flex-end;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    color: white;
-    font-family: Arial, sans-serif;
-    font-size: .7rem;
-    letter-spacing: .15em;
-    writing-mode: vertical-rl;
-    margin-bottom: 10px;
-}
-
 .home-hero .note-line {
     height: 65px;
     width: 1px;
@@ -235,7 +216,7 @@
     bottom: 0;
     left: 0;
     padding: 17px 30px;
-    background: var(--home-sage);
+    background: var(--color-primary);
     color: white;
     font-family: Arial, sans-serif;
     font-size: .65rem;
@@ -248,7 +229,7 @@
 ========================================= */
 
 .home-intro {
-    background: var(--home-cream);
+    background: var(--color-surface);
 }
 
 .intro-layout {
@@ -269,7 +250,7 @@
 
     .intro-copy p:first-child {
         font-size: 1.2rem;
-        color: var(--home-dark);
+        color: var(--color-secondary);
     }
 
     .intro-copy .underlined-link {
@@ -282,7 +263,7 @@
 ========================================= */
 
 .practice-section {
-    background: var(--home-white);
+    background: var(--color-surface-alt);
 }
 
 .section-heading-center {
@@ -309,7 +290,7 @@
 .practice-card {
     display: flex;
     flex-direction: column;
-    background: var(--home-cream);
+    background: var(--color-surface);
     color: inherit;
     text-decoration: none;
     transition: transform .3s ease, box-shadow .3s ease;
@@ -327,16 +308,16 @@
     background-position: center;
 }
 
-.practice-image-one {
-    background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b');
+.practice-image-breathing {
+    background-image: url('/images/breathing.jpeg');
 }
 
-.practice-image-two {
-    background-image: url('https://images.unsplash.com/photo-1599447421416-3414500d18a5');
+.practice-image-small-group {
+    background-image: url('/images/small-group.jpeg');
 }
 
-.practice-image-three {
-    background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a');
+.practice-image-movement {
+    background-image: url('/images/movement.jpeg');
 }
 
 .practice-card-content {
@@ -348,7 +329,7 @@
 }
 
 .practice-card .card-number {
-    color: var(--home-sage);
+    color: var(--color-primary);
     font-family: Arial, sans-serif;
     font-size: .68rem;
     font-weight: 700;
@@ -368,8 +349,8 @@
 }
 
 .practice-card .card-link {
-    color: var(--home-dark);
-    border-bottom: 1px solid var(--home-sage);
+    color: var(--color-secondary);
+    border-bottom: 1px solid var(--color-primary);
     padding-bottom: 5px;
     font-family: Arial, sans-serif;
     font-size: .8rem;
@@ -382,7 +363,7 @@
 ========================================= */
 
 .home-philosophy {
-    background: var(--home-cream);
+    background: var(--color-surface);
 }
 
 .philosophy-layout {
@@ -401,7 +382,7 @@
         content: "";
         position: absolute;
         inset: 35px 0 0 35px;
-        border: 1px solid var(--home-sage);
+        border: 1px solid var(--color-primary);
         z-index: 0;
     }
 
@@ -440,7 +421,7 @@
 
 .philosophy-points {
     margin-top: 35px;
-    border-top: 1px solid rgba(65,76,67,.2);
+    border-top: 1px solid var(--color-border);
 }
 
     .philosophy-points > div {
@@ -448,18 +429,18 @@
         align-items: center;
         gap: 25px;
         padding: 14px 0;
-        border-bottom: 1px solid rgba(65,76,67,.2);
+        border-bottom: 1px solid var(--color-border);
     }
 
     .philosophy-points span {
-        color: var(--home-sage);
+        color: var(--color-primary);
         font-family: Arial, sans-serif;
         font-size: .75rem;
     }
 
     .philosophy-points p {
         margin: 0;
-        color: var(--home-dark);
+        color: var(--color-secondary);
         font-size: .9rem;
     }
 
@@ -469,7 +450,7 @@
 ========================================= */
 
 .home-locations {
-    background: var(--home-sage);
+    background: var(--color-primary);
 }
 
 .locations-layout {
@@ -480,7 +461,7 @@
 }
 
 .home-locations .eyebrow {
-    color: #edf1e8;
+    color: var(--color-surface-alt);
 }
 
 .locations-heading h2 {
@@ -490,7 +471,7 @@
 }
 
     .locations-heading h2 em {
-        color: #e6cfaf;
+        color: var(--color-accent);
     }
 
 .locations-content p {
@@ -519,8 +500,8 @@
     }
 
 .home-locations .yoga-btn-dark {
-    background: var(--home-cream);
-    color: var(--home-dark);
+    background: var(--color-surface);
+    color: var(--color-secondary);
 }
 
     .home-locations .yoga-btn-dark:hover {
@@ -533,7 +514,7 @@
 ========================================= */
 
 .home-meet {
-    background: var(--home-white);
+    background: var(--color-surface-alt);
 }
 
 .meet-layout {
@@ -556,7 +537,7 @@
         left: 20px;
         right: -20px;
         bottom: -20px;
-        border: 1px solid var(--home-sand);
+        border: 1px solid var(--color-surface-accent);
         z-index: 0;
     }
 
@@ -584,13 +565,13 @@
 ========================================= */
 
 .home-cta {
-    background: var(--home-dark);
+    background: var(--color-secondary);
     padding: 100px 20px;
     text-align: center;
 }
 
     .home-cta .eyebrow {
-        color: #d8bd9b;
+        color: var(--color-accent);
     }
 
     .home-cta h2 {
@@ -601,7 +582,7 @@
     }
 
         .home-cta h2 em {
-            color: #d8bd9b;
+            color: var(--color-accent);
         }
 
     .home-cta p {
@@ -609,6 +590,103 @@
         max-width: 580px;
         margin: 0 auto 35px;
     }
+
+
+/* =========================================
+   BREATHWORK FEATURE
+========================================= */
+
+.home-breathwork {
+    background: var(--color-background);
+}
+
+.home-breathwork-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.home-breathwork-image {
+    position: relative;
+    padding: 0 30px 30px 0;
+}
+
+    .home-breathwork-image::before {
+        content: "";
+        position: absolute;
+        inset: 35px 0 0 35px;
+        border: 1px solid var(--color-primary);
+        z-index: 0;
+    }
+
+    .home-breathwork-image img {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        height: 540px;
+        object-fit: cover;
+    }
+
+.home-breathwork-image-caption {
+    position: absolute;
+    bottom: 45px;
+    left: 20px;
+    right: 50px;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    color: var(--color-text-light);
+    font-family: Arial, sans-serif;
+    font-size: .65rem;
+    letter-spacing: .15em;
+    text-shadow: 0 1px 5px rgba(0,0,0,.5);
+}
+
+.home-breathwork-copy h2 {
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+    .home-breathwork-copy h2 em {
+        color: var(--color-primary);
+    }
+
+.home-breathwork-copy > p {
+    max-width: 520px;
+}
+
+.home-breathwork-copy .underlined-link {
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   RESPONSIVE BREATHWORK
+========================================= */
+
+@media (max-width: 991px) {
+    .home-breathwork-layout {
+        gap: 55px;
+    }
+}
+
+@media (max-width: 767px) {
+    .home-breathwork-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .home-breathwork-image img {
+        height: 400px;
+    }
+
+    .home-breathwork-copy h2 {
+        font-size: 3.3rem;
+    }
+}
+
 
 
 /* =========================================
@@ -666,7 +744,11 @@
     }
 
     .home-hero-overlay {
-        background: linear-gradient( 90deg, rgba(35,43,37,.83), rgba(35,43,37,.48) );
+        background: linear-gradient( 90deg, var(--color-overlay), var(--color-overlay-mid) );
+    }
+
+    .home-hero {
+        background-image: url('/images/hero_mobile.jpeg');
     }
 
     .home-hero-inner {

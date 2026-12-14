@@ -247,23 +247,6 @@
 
 /* PHILOSOPHY */
 
-.philosophy-section {
-    text-align: center;
-    padding: 8rem 2rem;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-    .philosophy-section h2 {
-        max-width: 750px;
-        margin: 0 auto 1.5rem;
-    }
-
-.philosophy-intro {
-    max-width: 620px;
-    margin: 0 auto 4rem !important;
-}
-
 .values-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -543,10 +526,6 @@
 
     .retreat-content {
         padding: 5rem 2rem;
-    }
-
-    .philosophy-section {
-        padding: 5rem 1.5rem;
     }
 
     .values-grid {

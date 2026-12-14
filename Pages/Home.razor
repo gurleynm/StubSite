@@ -1,4 +1,6 @@
 ﻿@page "/"
+@using BlazorBootstrap
+@inject IJSRuntime JSRuntime
 
 <div class="yoga-home">
 
@@ -11,8 +13,8 @@
                 <span class="eyebrow">YOGA · BREATHWORK · MINDFULNESS</span>
 
                 <h1>
-                    A practice that meets you where<br 
-                        <em>you are.</em>
+                    A practice that meets you where<br
+                    <em>you are.</em>
                 </h1>
 
                 <p>
@@ -75,7 +77,7 @@
                 <span class="eyebrow">EXPLORE YOUR SPACE</span>
 
                 <h2>
-                    Practice the fits<br/><em>your life.</em>
+                    Practice the fits<br /><em>your life.</em>
                 </h2>
 
                 <p>
@@ -229,6 +231,67 @@
         </div>
     </section>
 
+    <!-- TESTIMONIASLS-->
+
+    <section class="testimonials-section section-space" id="testimonials">
+        <div class="testimonials-container">
+
+            <div class="testimonials-heading">
+                <span class="eyebrow">KIND WORDS</span>
+                <h2>Stories from students</h2>
+                <p>
+                    Every practice is personal. Here's what students have shared
+                    about their experiences.
+                </p>
+            </div>
+
+            <div class="testimonial-carousel-container">
+                <button class="testimonial-arrow testimonial-arrow-left"
+                        @onclick="() => ScrollTestimonials(-1)"
+                        aria-label="Scroll testimonials left">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+                <div class="testimonial-viewport"
+                     @ref="_testimonialViewport">
+
+                    <div class="testimonial-track">
+                        @for (var o = 0; o < Testimonials.Count; o++)
+                        {
+                            @for (var i = 0; i < Testimonials.Count; i++)
+                            {
+                                int localI = i;
+                                var testimonial = Testimonials[localI];
+
+                                <article class="testimonial-card">
+                                    <div class="testimonial-quote-mark">“</div>
+
+                                    <blockquote>
+                                        @testimonial.Quote
+                                    </blockquote>
+
+                                    @if (!string.IsNullOrWhiteSpace(testimonial.Name))
+                                    {
+                                        <div class="testimonial-author">
+                                            <span></span>
+                                            <strong>@testimonial.Name</strong>
+                                        </div>
+                                    }
+                                </article>
+                            }
+                        }
+                    </div>
+                </div>
+
+                <button class="testimonial-arrow testimonial-arrow-right"
+                        @onclick="() => ScrollTestimonials(1)"
+                        aria-label="Scroll testimonials right">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+
+            </div>
+        </div>
+    </section>
 
     <!-- FLEXIBLE LOCATIONS -->
     <section class="home-locations section-space">
@@ -332,8 +395,65 @@
 </div>
 
 @code {
+
+    private List<Testimonial> Testimonials = new()
+    {
+        // Add approved student testimonials here.
+        // Example:
+        new("Anna creates such a welcoming environment...",
+            "Yoga Student")
+        , new("There is no better teacher!",
+            "Yoga Student")
+        , new("Stand in quote 3!",
+            "Yoga Student")
+        , new("Stand in quote 4!",
+            "Yoga Student")
+    };
+
+    private record Testimonial(string Quote, string Name);
+
+    private ElementReference _testimonialViewport;
+    private IJSObjectReference? _carouselModule;
+
     protected override void OnInitialized()
     {
         Constants.CurPage = "Home";
+    }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            _carouselModule = await JSRuntime.InvokeAsync<IJSObjectReference>(
+                "import",
+                "./js/Testimonials.js");
+
+            await _carouselModule.InvokeVoidAsync(
+                "initialize",
+                _testimonialViewport);
+        }
+    }
+
+    private async Task ScrollTestimonials(int direction)
+    {
+        if (_carouselModule is not null)
+        {
+            await _carouselModule.InvokeVoidAsync(
+                "scroll",
+                _testimonialViewport,
+                direction);
+        }
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        if (_carouselModule is not null)
+        {
+            await _carouselModule.InvokeVoidAsync(
+                "dispose",
+                _testimonialViewport);
+
+            await _carouselModule.DisposeAsync();
+        }
     }
 }

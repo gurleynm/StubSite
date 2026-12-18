@@ -316,8 +316,8 @@
     background-image: url('/images/small-group.jpeg');
 }
 
-.practice-image-movement {
-    background-image: url('/images/movement.jpeg');
+.practice-image-yoga-practice {
+    background-image: url('/images/yoga-practice.jpeg');
 }
 
 .practice-card-content {
@@ -696,7 +696,7 @@
 @media (max-width: 991px) {
 
     .yoga-home .section-space {
-        padding: 80px 0;
+        padding: 1em;
     }
 
     .intro-layout,
@@ -815,6 +815,303 @@
         text-transform: uppercase;
     }
 
+
+/* PRANA */
+.prana-section {
+    padding: 100px 24px;
+    background: var(--color-surface-alt);
+}
+
+.prana-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.prana-content {
+    max-width: 620px;
+}
+
+    .prana-content h2 {
+        margin: 14px 0 25px;
+    }
+
+    .prana-content p {
+        color: var(--color-text-muted);
+        line-height: 1.85;
+        margin-bottom: 18px;
+    }
+
+    .prana-content .prana-intro {
+        color: var(--color-secondary);
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 1.3rem;
+        line-height: 1.65;
+    }
+
+.prana-closing {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-top: 30px;
+}
+
+    .prana-closing p {
+        color: var(--color-primary);
+        font-family: Georgia, 'Times New Roman', serif;
+        font-style: italic;
+        font-size: 1.1rem;
+        margin: 0;
+    }
+
+.prana-divider {
+    flex-shrink: 0;
+    width: 32px;
+    height: 2px;
+    margin-top: 13px;
+    background: var(--color-accent);
+}
+
+.prana-visual {
+    max-width: 470px;
+    width: 100%;
+    justify-self: end;
+}
+
+.prana-image {
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 48% 48% 4px 4px;
+    background: var(--color-surface);
+}
+
+    .prana-image img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+    }
+
+.prana-image-caption {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 18px 5px 0;
+}
+
+    .prana-image-caption span:first-child {
+        color: var(--color-primary);
+        font-size: .75rem;
+        font-weight: 700;
+        letter-spacing: .15em;
+    }
+
+    .prana-image-caption span:last-child {
+        color: var(--color-text-muted);
+        font-size: .9rem;
+    }
+
+@media (max-width: 900px) {
+    .prana-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .prana-content {
+        max-width: 100%;
+    }
+
+    .prana-visual {
+        max-width: 500px;
+        justify-self: center;
+    }
+
+    .prana-image {
+        aspect-ratio: 16 / 10;
+        border-radius: 4px;
+    }
+}
+
+@media (max-width: 600px) {
+    .prana-section {
+        padding: 70px 22px;
+    }
+
+    .prana-container {
+        gap: 30px;
+    }
+
+    .prana-content .prana-intro {
+        font-size: 1.15rem;
+    }
+}
+
+
+
+/* PRIVATE & PERSONALIZED SESSIONS */
+.private-sessions-section {
+    padding: 100px 24px;
+    background: var(--color-background);
+}
+
+.private-sessions-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.private-sessions-heading {
+    max-width: 760px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+    .private-sessions-heading h2 {
+        margin: 14px 0 20px;
+    }
+
+    .private-sessions-heading p {
+        color: var(--color-text-muted);
+        line-height: 1.8;
+        max-width: 680px;
+        margin: 0 auto;
+    }
+
+.private-sessions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.private-session-card {
+    padding: 35px;
+    background: var(--color-surface-alt);
+    border: 1px solid var(--color-border);
+    transition: transform .25s ease, border-color .25s ease;
+}
+
+    .private-session-card:hover {
+        transform: translateY(-4px);
+        border-color: var(--color-primary);
+    }
+
+.private-session-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--color-accent);
+    border-radius: 50%;
+    margin-bottom: 22px;
+}
+
+    .private-session-icon span {
+        color: var(--color-primary);
+        font-size: .75rem;
+        font-weight: 700;
+        letter-spacing: .05em;
+    }
+
+.private-session-card h3 {
+    color: var(--color-secondary);
+    margin: 0 0 14px;
+    font-size: 1.3rem;
+}
+
+.private-session-card p {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.private-sessions-cta {
+    margin-top: 55px;
+    padding: 45px 30px;
+    text-align: center;
+    background: var(--color-primary);
+    color: var(--color-text-light);
+}
+
+    .private-sessions-cta h3 {
+        color: var(--color-text-light);
+        margin: 0 0 12px;
+        font-family: Georgia, 'Times New Roman', serif;
+        font-size: 1.65rem;
+        font-weight: 400;
+    }
+
+    .private-sessions-cta p {
+        max-width: 600px;
+        margin: 0 auto 25px;
+        color: rgba(255, 255, 255, .85);
+        line-height: 1.7;
+    }
+
+.private-sessions-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 14px 24px;
+    background: var(--color-background);
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: .9rem;
+    font-weight: 700;
+    transition: background .2s ease, transform .2s ease;
+}
+
+    .private-sessions-button:hover {
+        background: var(--color-surface);
+        transform: translateY(-2px);
+    }
+
+    .private-sessions-button span {
+        font-size: 1.2rem;
+        transition: transform .2s ease;
+    }
+
+    .private-sessions-button:hover span {
+        transform: translateX(4px);
+    }
+
+@media (max-width: 767px) {
+    .private-sessions-section {
+        padding: 70px 22px;
+    }
+
+    .private-sessions-heading {
+        margin-bottom: 35px;
+    }
+
+    .private-sessions-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .private-session-card {
+        padding: 28px 25px;
+    }
+
+    .private-sessions-cta {
+        margin-top: 35px;
+        padding: 35px 22px;
+    }
+
+        .private-sessions-cta h3 {
+            font-size: 1.4rem;
+        }
+
+    .private-sessions-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
 /* RESPONSIVE */
 
 @media (max-width: 900px) {
@@ -845,10 +1142,6 @@
 
 
 @media (max-width: 767px) {
-
-    .yoga-home .section-space {
-        padding: 65px 0;
-    }
 
     /* HERO */
 

@@ -142,8 +142,8 @@
                                aria-label="@($"View {certification.Title} certification")">
 
                                 <div class="certification-image">
-                                    @* <img src="@certification.ImagePath" *@
-                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRahTWSzr0eoD22Luw1IoeBfe-4JhvD_RweTUHNcI9apQ&s"
+                                    @* <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRahTWSzr0eoD22Luw1IoeBfe-4JhvD_RweTUHNcI9apQ&s" *@
+                                    <img src="@ToPNG(certification.ImagePath)"
                                          alt="@certification.Title"
                                          loading="lazy" />
                                 </div>
@@ -192,17 +192,21 @@
     private List<CertificationDocument> CertificationDocuments = new()
     {
         new("200-Hour Yoga Teacher Training",
-            "/images/certifications/200ytt.jpg"),
+            "/images/200ytt.jpeg"),
 
         new("Trauma-Informed Yin Certification",
-            "/images/certifications/yin.jpg"),
+            "/images/yin-yoga.pdf"),
 
         new("Conscious Connected Breathwork Facilitator",
-            "/images/certifications/conscious.jpg"),
-
-        new("Pre-natal Yoga",
-            "/images/certifications/prenatal.jpg")
+            "/images/breath-cert.pdf"),
     };
 
     private record CertificationDocument(string Title, string ImagePath);
+    private string ToPNG(string imagePath) 
+    {
+        if (imagePath.EndsWith("jpeg"))
+            return imagePath;
+
+        return System.IO.Path.ChangeExtension(imagePath, ".png"); 
+    }
 }

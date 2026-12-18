@@ -1,6 +1,5 @@
 ﻿@page "/"
 @using BlazorBootstrap
-@inject IJSRuntime JSRuntime
 
 <div class="yoga-home">
 
@@ -88,7 +87,7 @@
             <div class="practice-grid">
 
                 <a href="/classes" class="practice-card">
-                    <div class="practice-image practice-image-movement"></div>
+                    <div class="practice-image practice-image-yoga-practice"></div>
 
                     <div class="practice-card-content">
                         <span class="card-number">01 / MOVEMENT</span>
@@ -180,6 +179,63 @@
     </section>
 
 
+    <section class="prana-section" id="prana">
+        <div class="prana-container">
+            <div class="prana-content">
+                <span class="eyebrow">THE BREATH OF LIFE</span>
+
+                <h2>Prana - The Life Force Within</h2>
+
+                <p class="prana-intro">
+                    In yogic philosophy, <em>prana</em> is often described
+                    as the vital life force or energy that flows through
+                    all living things.
+                </p>
+
+                <p>
+                    It is what gives us life, connects us to the present
+                    moment, and reminds us of the energy that exists
+                    within us.
+                </p>
+
+                <p>
+                    Breathing is something we do every day, often without
+                    a second thought. But when we begin to bring awareness
+                    and intention to the breath, it can become a powerful
+                    way to connect with this life force.
+                </p>
+
+                <p>
+                    This is something I strive to bring into the practices I teach.
+                    My hope is to create space for each person to 
+                    explore their own relationship with the breath, cultivate awareness, and 
+                    find a greater sense of balance between body, mind, and energy.
+                </p>
+
+                <div class="prana-closing">
+                    <span class="prana-divider"></span>
+                    <p>
+                        The breath is always with us. Sometimes, all we need is a moment to reconnect with it.
+                    </p>
+                </div>
+            </div>
+
+            <div class="prana-visual">
+                <div class="prana-image">
+                    <img src="/images/hero.jpeg"
+                         alt="A peaceful moment of mindful breathing in nature"
+                         loading="lazy" />
+                </div>
+
+                <div class="prana-image-caption">
+                    <span>PRANA</span>
+                    <span>Life force. Vital energy. Breath.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
     <!-- PHILOSOPHY -->
     <section class="home-philosophy section-space">
         <div class="container philosophy-layout">
@@ -231,8 +287,93 @@
         </div>
     </section>
 
-    <!-- TESTIMONIASLS-->
 
+    <section class="private-sessions-section" id="private-sessions">
+        <div class="private-sessions-container">
+            <div class="private-sessions-heading">
+                <span class="eyebrow">YOUR PRACTICE, YOUR WAY</span>
+
+                <h2>A Practice That Meets You Where You Are</h2>
+
+                <p>
+                    Your practice should fit your life, not the other way
+                    around. All sessions can be tailored to meet
+                    your needs.
+                </p>
+            </div>
+
+            <div class="private-sessions-grid">
+                <article class="private-session-card">
+                    <div class="private-session-icon">
+                        <span><Icon Name="IconName.Person" /></span>
+                    </div>
+                    <h3>Private Sessions</h3>
+                    <p>
+                        1:1 yoga or breathwork sessions shaped
+                        around your goals, experience, and comfort level.
+                        A chance to receive individual attention and
+                        explore your practice at your own pace.
+                    </p>
+                </article>
+
+                <article class="private-session-card">
+                    <div class="private-session-icon">
+                        <span><Icon Name="IconName.People" /></span>
+                    </div>
+                    <h3>Small Groups</h3>
+                    <p>
+                        Bring friends, family, or a group together for
+                        a shared experience. Sessions can be customized
+                        for your group's interests, needs, and experience.
+                    </p>
+                </article>
+
+                <article class="private-session-card">
+                    <div class="private-session-icon">
+                        <span><Icon Name="IconName.Person" /></span>
+                        <span style="margin:5px"><strong>&frasl;</strong></span>
+                        <span><Icon Name="IconName.Laptop" /></span>
+                    </div>
+                    <h3>In-Person or Virtual</h3>
+                    <p>
+                        Practice together in person or connect from
+                        wherever you are through a virtual session.
+                        Locations and arrangements can be discussed
+                        based on your needs.
+                    </p>
+                </article>
+
+                <article class="private-session-card">
+                    <div class="private-session-icon">
+                        <span><Icon Name="IconName.PersonWorkspace" /></span>
+                    </div>
+                    <h3>Community &amp; Workplace</h3>
+                    <p>
+                        Bring yoga and breathwork to schools, businesses,
+                        organizations, and community groups through
+                        customized sessions and wellness experiences.
+                    </p>
+                </article>
+            </div>
+
+            <div class="private-sessions-cta">
+                <h3>Let's create a practice that works for you.</h3>
+
+                <p>
+                    Have something specific in mind? Reach out and
+                    let's talk about what your session could look like.
+                </p>
+
+                <a href="/contact-me?subject=Private Session" class="private-sessions-button">
+                    Schedule a Private Session
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TESTIMONIASLS-->
     <section class="testimonials-section section-space" id="testimonials">
         <div class="testimonials-container">
 
@@ -245,50 +386,28 @@
                 </p>
             </div>
 
-            <div class="testimonial-carousel-container">
-                <button class="testimonial-arrow testimonial-arrow-left"
-                        @onclick="() => ScrollTestimonials(-1)"
-                        aria-label="Scroll testimonials left">
-                    <i class="bi bi-chevron-left"></i>
-                </button>
+            <div class="testimonial-container">
+                @for (var i = 0; i < Testimonials.Count; i++)
+                {
+                    int localI = i;
+                    var testimonial = Testimonials[localI];
 
-                <div class="testimonial-viewport"
-                     @ref="_testimonialViewport">
+                    <article class="testimonial-card">
+                        <div class="testimonial-quote-mark">“</div>
 
-                    <div class="testimonial-track">
-                        @for (var o = 0; o < Testimonials.Count; o++)
+                        <blockquote>
+                            @testimonial.Quote
+                        </blockquote>
+
+                        @if (!string.IsNullOrWhiteSpace(testimonial.Name))
                         {
-                            @for (var i = 0; i < Testimonials.Count; i++)
-                            {
-                                int localI = i;
-                                var testimonial = Testimonials[localI];
-
-                                <article class="testimonial-card">
-                                    <div class="testimonial-quote-mark">“</div>
-
-                                    <blockquote>
-                                        @testimonial.Quote
-                                    </blockquote>
-
-                                    @if (!string.IsNullOrWhiteSpace(testimonial.Name))
-                                    {
-                                        <div class="testimonial-author">
-                                            <span></span>
-                                            <strong>@testimonial.Name</strong>
-                                        </div>
-                                    }
-                                </article>
-                            }
+                            <div class="testimonial-author">
+                                <span></span>
+                                <strong>@testimonial.Name</strong>
+                            </div>
                         }
-                    </div>
-                </div>
-
-                <button class="testimonial-arrow testimonial-arrow-right"
-                        @onclick="() => ScrollTestimonials(1)"
-                        aria-label="Scroll testimonials right">
-                    <i class="bi bi-chevron-right"></i>
-                </button>
-
+                    </article>
+                }
             </div>
         </div>
     </section>
@@ -321,7 +440,7 @@
                     <span>Organizations</span>
                 </div>
 
-                <a href="/contact-me" class="yoga-btn yoga-btn-dark">
+                <a href="/contact-me?subject=Private Session" class="yoga-btn yoga-btn-dark">
                     Find the right fit <span>→</span>
                 </a>
 
@@ -395,60 +514,27 @@
     {
         // Add approved student testimonials here.
         // Example:
-        new("Anna creates such a welcoming environment...",
-            "Yoga Student")
-        , new("There is no better teacher!",
-            "Breathwork Student")
-        , new("Stand in quote 3!",
-            "Yoga Student")
-        , new("Stand in quote 4!",
-            "Breathwork Student")
+        new("This yoga class was amazing! I am relatively new to yoga, and Anna did a great job explaining the poses and differentiating " + 
+            "the lesson for different levels. The pace was perfect for me. The atmosphere and soundtrack were relaxing. " + 
+            "I will definitely be back!",
+            "Emily")
+        , new("I had such a great experience at this yoga class! The environment was incredibly comfortable, welcoming, and relaxing, making " + 
+              "it easy to feel at ease throughout the entire class. Anna created a great atmosphere, and I really enjoyed the overall experience. " +
+              "The lavender-scented towels at the end were such a thoughtful touch and the perfect way to finish the session. I would definitely " + 
+              "recommend this class to anyone looking for a relaxing and refreshing experience. I can’t wait to come back!",
+              "Henry")
+        , new("Anna is an amazing meditation guide and breathwork instructor. She holds very sophisticated space that feels both embodied and deep presence, but also that reflects a sense of calm attentiveness and flow that easily weaves into the vinyasa practice. " +
+            "Anna has a natural grace and intuitive way of guiding and leading, and anyone who is lucky enough to attend one of her yoga classes, meditations, or breathwork practices will be in great hands. She's holistic, intentional, and also does a really great job with creating organic pacing, whether it's in meditation or in breathwork practice. " +
+            "I highly recommend her. When training with her, I was so impressed by her capacity to lead intentionally, especially the depth of sophistication she brought to the practice from the beginning. " +
+            "Anna is awesome, amazing, and has such a lovely spirit and vibe. And whether you're attending one of her yoga classes, one of her retreats, or one of her meditation practices, you're in store for a really balanced and intentional space that will provide really relaxation and joy. 💛",
+            "Delia")
     };
 
     private record Testimonial(string Quote, string Name);
 
-    private ElementReference _testimonialViewport;
-    private IJSObjectReference? _carouselModule;
 
     protected override void OnInitialized()
     {
         Constants.CurPage = "Home";
-    }
-
-    protected override async Task OnAfterRenderAsync(bool firstRender)
-    {
-        if (firstRender)
-        {
-            _carouselModule = await JSRuntime.InvokeAsync<IJSObjectReference>(
-                "import",
-                "./js/Testimonials.js");
-
-            await _carouselModule.InvokeVoidAsync(
-                "initialize",
-                _testimonialViewport);
-        }
-    }
-
-    private async Task ScrollTestimonials(int direction)
-    {
-        if (_carouselModule is not null)
-        {
-            await _carouselModule.InvokeVoidAsync(
-                "scroll",
-                _testimonialViewport,
-                direction);
-        }
-    }
-
-    public async ValueTask DisposeAsync()
-    {
-        if (_carouselModule is not null)
-        {
-            await _carouselModule.InvokeVoidAsync(
-                "dispose",
-                _testimonialViewport);
-
-            await _carouselModule.DisposeAsync();
-        }
     }
 }

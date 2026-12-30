@@ -7,9 +7,19 @@
 @using StubSite.Shared.Specific
 @using static StubSite.Shared.Specific.CustomTimeSlot
 
+@* 
+
+Save for possible future updates
+
 <BookingWidget @ref="bookingWidget" Title="Book a Session"
                Slots="@AvailableSlots"
                Options="@Options" />
+ *@
+
+<WeeklyClasses SunriseUrl="https://www.bloomyogaloft.com/service-page/sunrise-vinyasa"
+               MondayUrl="https://www.bloomyogaloft.com/service-page/mid-week-vinyasa" />
+
+<CustomSessions />
 
 @code {
     List<BookingSlot> AvailableSlots = new();
@@ -103,7 +113,7 @@
     {
         if(firstRender)
         {
-            await bookingWidget.SelectDate(AvailableSlots[0].Date);
+            //await bookingWidget.SelectDate(AvailableSlots[0].Date);
             StateHasChanged();
         }
     }

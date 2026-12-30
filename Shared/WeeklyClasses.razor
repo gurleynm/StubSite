@@ -1,0 +1,90 @@
+﻿@using BlazorBootstrap
+
+<section class="weekly-classes">
+    <div class="weekly-classes-container">
+
+        <div class="weekly-classes-header">
+            <span class="weekly-classes-eyebrow">COME PRACTICE WITH ME</span>
+            <h2>Weekly Classes</h2>
+            <p>
+                Join me on the mat for movement, breath, and a little
+                time for yourself. Find a class that fits your week
+                and come practice with me!
+            </p>
+        </div>
+
+        <div class="weekly-classes-grid">
+
+            <a href="@SunriseUrl"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="weekly-class-card">
+
+                <div class="weekly-class-icon">
+                    <Icon Name="IconName.Sunrise" />
+                </div>
+
+                <h3>Sunrise Vinyasa</h3>
+
+                <div class="weekly-class-schedule">
+                    <span>Friday</span>
+                    <strong>6:00 AM</strong>
+                </div>
+
+                <div class="weekly-class-location">
+                    <Icon Name="IconName.GeoAlt" />
+                    <span>Bloom Loft Yoga</span>
+                </div>
+
+                <div class="weekly-class-link">
+                    View Class Details
+                    <Icon Name="IconName.ArrowUpRight" />
+                </div>
+
+            </a>
+
+            <a href="@MondayUrl"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="weekly-class-card">
+
+                <div class="weekly-class-icon">
+                    <Icon Name="IconName.Sun" />
+                </div>
+
+                <h3>Monday Momentum Flow</h3>
+
+                <div class="weekly-class-schedule">
+                    <span>Monday</span>
+                    <strong>4:30 PM</strong>
+                </div>
+
+                <div class="weekly-class-location">
+                    <Icon Name="IconName.GeoAlt" />
+                    <span>Bloom Loft Yoga</span>
+                </div>
+
+                <div class="weekly-class-link">
+                    View Class Details
+                    <Icon Name="IconName.ArrowUpRight" />
+                </div>
+
+            </a>
+
+        </div>
+
+        <p class="weekly-classes-note">
+            All classes take place at Bloom Loft Yoga.
+            Click a class to view details and scheduling.
+        </p>
+
+    </div>
+</section>
+
+@code {
+    [Parameter]
+    public string SunriseUrl { get; set; } = "#";
+
+    [Parameter]
+    public string MondayUrl { get; set; } = "#";
+}
